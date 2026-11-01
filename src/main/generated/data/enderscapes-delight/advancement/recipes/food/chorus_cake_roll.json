@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_chorus_cake_roll_slice": {
+      "conditions": {
+        "items": [
+          {
+            "items": "enderscapes-delight:chorus_cake_roll_slice"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "enderscapes-delight:chorus_cake_roll"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_chorus_cake_roll_slice"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "enderscapes-delight:chorus_cake_roll"
+    ]
+  }
+}

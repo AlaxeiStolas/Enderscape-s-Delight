@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "chorus_cake_roll",
+  "ingredients": [
+    "enderscapes-delight:chorus_cake_roll_slice",
+    "enderscapes-delight:chorus_cake_roll_slice",
+    "enderscapes-delight:chorus_cake_roll_slice",
+    "enderscapes-delight:chorus_cake_roll_slice",
+    "enderscapes-delight:chorus_cake_roll_slice",
+    "enderscapes-delight:chorus_cake_roll_slice",
+    "enderscapes-delight:chorus_cake_roll_slice"
+  ],
+  "result": {
+    "id": "enderscape:chorus_cake_roll"
+  }
+}

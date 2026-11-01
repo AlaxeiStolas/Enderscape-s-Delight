@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "ender_escape",
+  "key": {
+    "B": "minecraft:bowl",
+    "C": "minecraft:chorus_fruit",
+    "D": "enderscapes-delight:drifter_tentacles",
+    "R": "enderscapes-delight:cooked_rustle_slice"
+  },
+  "pattern": [
+    "RCD",
+    " B "
+  ],
+  "result": {
+    "id": "enderscapes-delight:ender_escape"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "enderscape:bottle_drift_jelly",
+  "criteria": {
+    "obtained": {
+      "conditions": {
+        "items": [
+          {
+            "items": "enderscapes-delight:glazed_flanger_berry"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.enderscapes-delight.glazed_flanger_berry_obtained.description"
+    },
+    "icon": {
+      "id": "enderscapes-delight:glazed_flanger_berry"
+    },
+    "title": {
+      "translate": "advancement.enderscape.glazed_flanger_berry_obtained"
+    }
+  },
+  "requirements": [
+    [
+      "obtained"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
