@@ -1,10 +1,14 @@
 package net.brixian.enderscapesdelight;
 
 import net.brixian.enderscapesdelight.block.EnderscapeDelightBlocks;
+import net.brixian.enderscapesdelight.effect.EDEffects;
+import net.brixian.enderscapesdelight.effect.EDPotion;
+import net.brixian.enderscapesdelight.effect.EDPotionids;
 import net.brixian.enderscapesdelight.item.EnderscapeDelightItems;
 import net.brixian.enderscapesdelight.item.EnderscapesDelightItemGroup;
 import net.fabricmc.api.ModInitializer;
 
+import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -15,6 +19,10 @@ public class EnderscapesDelight implements ModInitializer {
 	// It is considered best practice to use your mod id as the logger's name.
 	// That way, it's clear which mod wrote info, warnings, and errors.
 	public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+	public static Identifier id(String path) {
+		return Identifier.tryBuild(MOD_ID, path);
+	}
+
 
 	@Override
 	public void onInitialize() {
@@ -23,5 +31,7 @@ public class EnderscapesDelight implements ModInitializer {
 		EnderscapeDelightBlocks.registerModBlocks();
 		EnderscapesDelightItemGroup.registerEDModCreativeModeTabs();
 		EntityTypesRegistry.register();
+		EDEffects.register();
+		EDPotion.register();
 	}
 }

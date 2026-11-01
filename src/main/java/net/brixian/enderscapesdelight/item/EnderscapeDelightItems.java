@@ -7,6 +7,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
 import net.minecraft.core.Registry;
+import net.penumbra.enderscape.registry.item.EnderscapeItems;
 
 
 import java.util.function.Function;
@@ -16,7 +17,7 @@ public class EnderscapeDelightItems {
     public static final Item RUSTLE_SLICE = registerItem("rustle_slice", settings -> new Item(settings.food(EnderscapeDelightFood.RUSTLE_SLICE, EnderscapeDelightFood.RUSTLE_SLICE_EFFECT)));
     public static final Item COOKED_RUSTLE_SLICE = registerItem("cooked_rustle_slice", settings -> new Item(settings.food(EnderscapeDelightFood.COOKED_RUSTLE_SLICE)));
     public static final Item GLAZED_FLANGERBERRY = registerItem("glazed_flanger_berry", settings -> new Item(settings.food(EnderscapeDelightFood.GLAZED_FLANGERBERRY)));
-    public static final Item DOUBLE_GLAZED_FLANGERBERRY = registerItem("double_glazed_flanger_berry", settings -> new Item(settings.food(EnderscapeDelightFood.DOUBLE_GLAZED_PURUBERRY, EnderscapeDelightFood.DOUBLED_GLAZED_PURUBERRY_EFFECT)));
+    public static final Item DOUBLE_GLAZED_FLANGERBERRY = registerItem("double_glazed_flanger_berry", settings -> new Item(settings.food(EnderscapeDelightFood.DOUBLE_GLAZED_PURUBERRY, EnderscapeDelightFood.DOUBLED_GLAZED_PURUBERRY_EFFECT).rarity(Rarity.UNCOMMON)));
 
     public static final Item DRIFTER_TENTACLE_SPAGHETTI = registerItem("drifter_tentacle_spaghetti",settings -> new Item(settings.food(EnderscapeDelightFood.DRIFT_TENTACLE_SPAGHETTI, EnderscapeDelightFood.DRIFT_TENTACLE_SPAGHETTI_EFFECT).stacksTo(16).usingConvertsTo(Items.BOWL)));
     public static final Item DRIFT_JELLY_SANDWICH = registerItem("drift_jelly_sandwich", settings -> new Item(settings.food(EnderscapeDelightFood.DRIFT_JELLY_SANDWICH, EnderscapeDelightFood.DRIFT_JELLY_SANDWICH_EFFECT)));
@@ -39,7 +40,7 @@ public class EnderscapeDelightItems {
     public static final Item ENLIGHTENED_PUNCH = registerItem("enlightened_punch", settings -> new Item(settings.food(EnderscapeDelightFood.ENLIGHTENED_PUNCH, EnderscapeDelightFood.ENLIGHTENED_PUNCH_EFFECT).stacksTo(16).usingConvertsTo(Items.GLASS_BOTTLE)));
     public static final Item DRIFT_GUMMY = registerItem("drift_gummy", settings -> new Item(settings.food(EnderscapeDelightFood.DRIFT_GUMMY, EnderscapeDelightFood.DRIFT_GUMMY_EFFECT)));
     public static final Item CHORUS_CAKE_ROLL_SLICE = registerItem("chorus_cake_roll_slice", settings -> new Item(settings.food(EnderscapeDelightFood.CHORUS_CAKE_ROLL_SLICE, EnderscapeDelightFood.CHORUS_CAKE_ROLL_EFFECT)));
-
+    public static final Item MYSTERY_RING = registerItem("mystery_ring", Item::new);
     //Unused
     public static final Item RUBBLE_PLATE = registerItem("rubble_plate", Item::new);
     public static final Item CHORUS_CUP = registerItem("chorus_cup", Item::new);

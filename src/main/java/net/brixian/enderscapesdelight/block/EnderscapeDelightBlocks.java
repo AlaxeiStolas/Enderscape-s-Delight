@@ -7,6 +7,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
@@ -55,6 +56,7 @@ public class EnderscapeDelightBlocks {
     public static Block MURUBLIGHT_CABINET = registerBlock("murublight_cabinet", CabinetBlock::new, Block.Properties.ofFullCopy(Blocks.BARREL));
     public static Block VEILED_CABINET = registerBlock("veiled_cabinet", CabinetBlock::new, Block.Properties.ofFullCopy(Blocks.BARREL));
 
+    // Crops
     //Feasts and Pies
     public static Block FLANGER_BERRY_COBBLER = registerBlock("flanger_berry_cobbler", properties -> new PieBlock(properties, () -> EnderscapeDelightItems.FLANGER_BERRY_COBBLER_SLICE), Block.Properties.of());
     public static Block STUFFED_FLANGER_BERRY_BLOCK = registerBlock("stuffed_flanger_berry_block", properties ->  new FeastBlock(properties, () -> (Item) EnderscapeDelightItems.STUFFED_FLANGER_BERRY, false), Block.Properties.ofFullCopy(Blocks.CAKE));
