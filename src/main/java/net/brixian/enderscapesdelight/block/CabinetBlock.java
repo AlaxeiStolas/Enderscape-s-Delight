@@ -1,6 +1,5 @@
 package net.brixian.enderscapesdelight.block;
 // This code belongs to Storage Delight! Please give the creator, Axperty credit for the code. If requested by Axperty I will remove the code.
-import com.mojang.serialization.MapCodec;
 import net.brixian.enderscapesdelight.block.entity.CabinetBlockEntity;
 import net.minecraft.world.level.block.BaseEntityBlock;
 import net.minecraft.world.level.block.Block;
@@ -31,18 +30,12 @@ import net.minecraft.world.level.Level;
 import org.jetbrains.annotations.Nullable;
 
 public class CabinetBlock extends BaseEntityBlock {
-    public static final MapCodec<CabinetBlock> CODEC = simpleCodec(CabinetBlock::new);
-
     public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final BooleanProperty OPEN = BlockStateProperties.OPEN;
 
     public CabinetBlock() {
         super(Properties.ofFullCopy(Blocks.BARREL));
         registerDefaultState(getStateDefinition().any().setValue(FACING, Direction.NORTH).setValue(OPEN, false));
-    }
-
-    public MapCodec<CabinetBlock> codec() {
-        return CODEC;
     }
 
     public CabinetBlock(Properties settings) {

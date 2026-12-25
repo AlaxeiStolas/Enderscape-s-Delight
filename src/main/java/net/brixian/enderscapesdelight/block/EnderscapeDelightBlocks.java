@@ -11,6 +11,7 @@ import net.minecraft.tags.BlockTags;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import vectorwing.farmersdelight.common.block.FeastBlock;
 import vectorwing.farmersdelight.common.block.PieBlock;
@@ -21,13 +22,13 @@ public class EnderscapeDelightBlocks {
     //Crates
     public static final Block CHORUS_FRUIT_CRATE = registerBlock("chorus_fruit_crate",
             properties -> new Block(properties.strength(2f, 3f)
-                    .requiresCorrectToolForDrops().sound(SoundType.WOOD)), Block.Properties.of());
+                    .requiresCorrectToolForDrops().sound(BlockSoundSets.WOOD)), Block.Properties.of());
     public static final Block FLANGER_BERRY_CRATE = registerBlock("flanger_berry_crate",
             properties -> new Block(properties.strength(2f, 3f)
-                    .requiresCorrectToolForDrops().sound(SoundType.WOOD)), Block.Properties.of());
+                    .requiresCorrectToolForDrops().sound(BlockSoundSets.WOOD)), Block.Properties.of());
     public static final Block MURUBLIGHT_BRACKET_CRATE = registerBlock("murublight_bracket_crate",
             properties -> new Block(properties.strength(2f, 3f)
-                    .requiresCorrectToolForDrops().sound(SoundType.WOOD)), Block.Properties.of());
+                    .requiresCorrectToolForDrops().sound(BlockSoundSets.WOOD)), Block.Properties.of());
 
     //Rubble Chitin Blockset
     public static final Block RUBBLE_CHITIN_BLOCK = registerBlock("rubble_chitin_block",

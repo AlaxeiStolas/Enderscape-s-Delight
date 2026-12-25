@@ -1,5 +1,4 @@
 {
-  "parent": "minecraft:recipes/root",
   "criteria": {
     "has_rustle_slice": {
       "conditions": {
@@ -13,11 +12,12 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "enderscapes-delight:cooked_rustle_slice_by_campfire_cooking"
+        "recipes": "enderscapes-delight:cooked_rustle_slice_by_campfire_cooking"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
   },
+  "parent": "minecraft:recipes/root",
   "requirements": [
     [
       "has_the_recipe",

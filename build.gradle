@@ -50,16 +50,14 @@ fabricApi {
 
 dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
-	//Enderscape
-	implementation "maven.modrinth:btCrWvHr:4DwOA1hE"
-	//YACL
-	implementation "maven.modrinth:1eAoo2KR:cnfPzuFU"
-	//Trimpatcher
-	implementation "maven.modrinth:bNK1MS7o:VwpMfwIb"
-	//Lithostiched
-	implementation "maven.modrinth:XaDC71GB:vVFCOh7u"
-	//Farmer's Delight
-	implementation "maven.modrinth:7vxePowz:Mzm7vta8"
+	//Enderscape (3.0.7+mc26.4 - supports 26.4 & 26.4.1)
+	implementation "maven.modrinth:btCrWvHr:8CCGzttJ"
+	//YACL (3.9.12+26.4-fabric - supports 26.4 & 26.4.1)
+	implementation "maven.modrinth:1eAoo2KR:f3Fh91cl"
+	//Lithostitched (2.0.9-fabric-26.4 - supports 26.4 & 26.4.1)
+	implementation "maven.modrinth:XaDC71GB:acSsBxLl"
+	//Farmer's Delight Refabricated (26.4-3.6.32 - supports 26.4 & 26.4.1)
+	implementation "maven.modrinth:7vxePowz:TdhT3zvl"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 
 	// Fabric API. This is technically optional, but you probably want it anyway.

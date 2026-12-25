@@ -1,5 +1,4 @@
 {
-  "parent": "minecraft:recipes/root",
   "criteria": {
     "has_rubble_chitin": {
       "conditions": {
@@ -13,11 +12,12 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "enderscapes-delight:rubble_lantern"
+        "recipes": "enderscapes-delight:rubble_lantern"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
   },
+  "parent": "minecraft:recipes/root",
   "requirements": [
     [
       "has_the_recipe",

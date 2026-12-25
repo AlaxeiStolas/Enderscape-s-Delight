@@ -1,5 +1,4 @@
 {
-  "parent": "minecraft:recipes/root",
   "criteria": {
     "has_dusk_rubble": {
       "conditions": {
@@ -13,11 +12,12 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "enderscapes-delight:dusk_rubble_slab"
+        "recipes": "enderscapes-delight:dusk_rubble_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
   },
+  "parent": "minecraft:recipes/root",
   "requirements": [
     [
       "has_the_recipe",
